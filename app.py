@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
-    message = "Hello User"
+    message = "Hello User --> This is automated build using jenkins 🚀"
     return message
 
 if __name__ == "__main__":
